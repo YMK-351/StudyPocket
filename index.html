@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyPocket ThoughtCitadel — 100% Offline Android Study App</title>
+  <meta name="description" content="StudyPocket ThoughtCitadel is a 100% offline Android study app combining organized notes, spaced repetition flashcards, study planning, and a focus timer—with zero accounts or tracking." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px 48px;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: #dbeafe;
+      color: #1e40af;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 2.2rem; margin-bottom: 10px; }
+    .subtitle { color: var(--muted); max-width: 600px; margin: 0 auto 24px; font-size: 1.05rem; }
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 14px 28px;
+      border-radius: 10px;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: var(--primary-hover); }
+    .meta { margin-top: 12px; font-size: 0.85rem; color: var(--muted); }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+    h2 { font-size: 1.4rem; margin-bottom: 14px; }
+    ul { padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 8px; }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px;
+      margin-top: 12px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 16px; }
+    footer a { color: var(--primary); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">100% Offline • Free &amp; Open Source</span>
+      <h1>StudyPocket ThoughtCitadel</h1>
+      <p class="subtitle">A self-contained, distraction-free Android study fortress with notes, spaced repetition flashcards, study planning, and a focus timer—stored completely on your device.</p>
+      <a class="btn" href="PASTE_APK_LINK_HERE">Download APK (v1.0.0)</a>
+      <p class="meta">Android 8.0+ • Package: <code>com.studypocket.offline</code></p>
+    </header>
+
+    <section>
+      <h2>Key Features</h2>
+      <ul>
+        <li><strong>Spaced Repetition Flashcards:</strong> Review cards with <em>Again</em>, <em>Good</em>, and <em>Mastered</em> intervals plus a <em>Due Today</em> filter.</li>
+        <li><strong>Organized Notes:</strong> Create and edit subject-tagged notes offline.</li>
+        <li><strong>Study Plan &amp; Focus Timer:</strong> Track daily due cards and run focused study sessions by subject.</li>
+        <li><strong>Local JSON Backup &amp; Restore:</strong> Export and import your study data anytime without cloud accounts.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Screenshots</h2>
+      <div class="gallery">
+        <img src="IMG_20261218_214226.jpg" alt="StudyPocket ThoughtCitadel screenshot 1" />
+        <img src="IMG_20261218_214303.jpg" alt="StudyPocket ThoughtCitadel screenshot 2" />
+        <img src="IMG_20261218_214337.jpg" alt="StudyPocket ThoughtCitadel screenshot 3" />
+        <img src="IMG_20261218_214406.jpg" alt="StudyPocket ThoughtCitadel screenshot 4" />
+      </div>
+    </section>
+
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p style="color: var(--muted);">
+        StudyPocket ThoughtCitadel operates 100% offline. The app does not collect, transmit, store on external servers, or share any personal data, analytics, or usage metrics. All notes, flashcards, study schedules, and timer logs remain strictly on your device unless you manually export a backup file.
+      </p>
+    </section>
+
+    <footer>
+      <p>View source code on <a href="PASTE_REPO_LINK_HERE">GitHub (YMK-351/StudyPocket)</a></p>
+    </footer>
+  </div>
+</body>
+</html>
